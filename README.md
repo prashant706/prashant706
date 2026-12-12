@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Prashant Shakya
 
-### 💻 Frontend Developer | Web Developer | Computer Science Student
+### 💻 Python Developer | Web Developer | Computer Science Student
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Frontend+Developer;Web+Development+Enthusiast;HTML+%7C+CSS+%7C+JavaScript;PHP+%7C+Python+%7C+MySQL;Always+Learning+New+Things!" alt="Typing SVG"/>
