@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Prashant Shakya
 
-### Aspiring Software Developer | BCA Student | Web & Python Developer
+### Aspiring Software Developer | BCA Student | Web & Python Developer 
 
 \<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Frontend+%26+Web+Developer;Python+%7C+Django+%7C+PHP;JavaScript+%7C+MySQL+%7C+SQL;Always+Learning+and+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Aspiring+Software+Developer;Frontend+%26+Web+Developer;Python+%7C+Django+%7C+PHP;JavaScript+%7C+MySQL+%7C+SQL;Always+Learning+and+Building)" alt="Typing SVG"/> \</p>
 
